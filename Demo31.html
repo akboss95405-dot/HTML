@@ -1,0 +1,100 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background: linear-gradient(45deg, rgba(75, 118, 118, 0.6), rgba(161, 116, 119, 0.6)), url("ninalozej-slovenia-10273246_1920.jpg");
+             background:url(IMAGE/image3.jpg); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        #outer {
+            min-height: 600px;
+            width: 1200px;
+            margin: 100px auto;
+        }
+
+        #left {
+            min-height: 600px;
+            width: 700px;
+            background-color: green;
+            background: transparent;
+            float: left;
+            padding-top: 200px;
+            box-sizing: border-box;
+            padding-left: 50px;
+            padding-right: 50px;
+            text-align: center;
+            color: white;
+            font-size: 40px;
+
+        }
+
+        #right {
+            min-height: 600px;
+            width: 500px;
+            background-color: rgba(24, 22, 22, .2);
+            float: left;
+            padding: 50px;
+            box-sizing: border-box;
+        }
+
+        .txt {
+            height: 55px;
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 25px;
+            box-sizing: border-box;
+            border: none;
+            background: none;
+            border-bottom: 5px solid rgb(196, 145, 145);
+        }
+
+        .txta {
+            height: 100px;
+        }
+
+        .btn {
+            height: 55px;
+            width: 100%;
+            background-color: rgb(175, 123, 123);
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0px 0px 20px 10px black inset;
+            transition: 1s;
+        }
+        .btn:hover{
+            box-shadow: 0px 0px 40px 10px black inset;
+            transition: 1s;
+        }
+
+        ::placeholder {
+            color: rgb(235, 219, 219) !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div id="left">
+            <div id="h">Welcome To <b style="color:tomato">Code Helper</b></div>
+            <p style="font-size: 20px;">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Mollitia dicta eaque dolorem error, aliquid
+                aspernatur ut corrupti quibusdam quisquam repellendus. Accusamus voluptatibus excepturi saepe architecto
+                incidunt recusandae? Inventore, assumenda eius?</p>
+            <button class="btn" style="width: 100px;">login</button>
+        </div>
+        <div id="right">
+            <input class="txt" type="text" placeholder="Name......"><br>
+            <input class="txt" type="email" placeholder="Email......"><br>
+            <input class="txt" type="Number" placeholder="Mobile Number......"><br>
+            <input class="txt" type="password" placeholder="password......"><br>
+            <textarea placeholder="Message..." class="txt txta"></textarea>
+            <br>
+            <button class="btn"> save </button>
+        </div>
+    </div>
+</body>
+
+</html>

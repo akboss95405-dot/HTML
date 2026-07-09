@@ -1,0 +1,64 @@
+<html>
+    <head> 
+        <style>
+            body
+            {
+                background: linear-gradient(45deg, rgb(0, 0, 0), rgb(43, 43, 233));
+                background: cover;
+            }
+            #outer
+            {
+                min-height: 400px;
+                width: 600px;
+                margin-top: 100;
+                box-sizing: border-box;
+            }
+            .row
+            {
+                min-height: 200px;
+                width: 600px;
+                box-sizing: border-box;
+                
+            }
+            .col
+            {
+                min-height: 190px;
+                width: 190px;
+                background:url(IMAGE/image6.jpg) ;
+                box-sizing: border-box;
+                float: left;
+                margin: 5px;
+                background-size: contain;
+                background-repeat: no-repeat;
+                background-position: center;
+                padding: 50px;
+               
+               
+                
+            }
+            .col:hover
+            {
+                transform:scale(1.05);
+                transition: 1s;
+                box-shadow: 0px 0px 40px 2px rgb(227, 227, 236);
+                
+            }
+        </style>
+    </head>
+    <body>
+       <div id="outer">
+               <div class="row">
+                    <div class="col"></div>
+                    <div class="col"></div>
+                    <div class="col"></div>
+               </div>
+               <div class="row">
+                    <div class="col"></div>
+                    <div class="col"></div>
+                    <div class="col"></div>
+               </div>        
+       </div>
+            
+        </div>
+    </body>
+</html>
